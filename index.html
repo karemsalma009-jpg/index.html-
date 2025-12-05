@@ -1,0 +1,243 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Floors Restaurant - Located in Zamalek</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #8B4513;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        nav {
+            background-color: #A0522D;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        section {
+            padding: 40px;
+            margin: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .floor {
+            display: none;
+        }
+        .floor.active {
+            display: block;
+        }
+        h2 {
+            color: #8B4513;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            margin: 10px 0;
+        }
+        .food-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .food-gallery img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        form {
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        label {
+            display: block;
+            margin: 10px 0 5px;
+        }
+        input, select, button {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        button {
+            background-color: #8B4513;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #A0522D;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #8B4513;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Global Floors Restaurant - Located in Zamalek</h1>
+        <p>Enjoy world cuisines across four unique floors</p>
+    </header>
+
+    <nav>
+        <a href="#" onclick="showFloor('egypt')">Floor 1: Egypt</a>
+        <a href="#" onclick="showFloor('japan')">Floor 2: Japan</a>
+        <a href="#" onclick="showFloor('india')">Floor 3: India</a>
+        <a href="#" onclick="showFloor('mexico')">Floor 4: Mexico</a>
+        <a href="#" onclick="showFloor('booking')">How to Book</a>
+    </nav>
+
+    <section id="egypt" class="floor active">
+        <h2>Floor 1: Egypt</h2>
+        <p>Indulge in traditional Egyptian dishes like koshary, stuffed items, mandi, and grilled chicken. This floor takes you on a journey to the heart of Egyptian culture.</p>
+        <h3>Menu:</h3>
+        <ul>
+            <li>Koshary - Famous rice and lentil dish</li>
+            <li>Stuffed - Stuffed pigeon or vegetables with rice</li>
+            <li>Mandi - Slow-cooked rice with meat</li>
+            <li>Grilled Chicken - Marinated and grilled chicken</li>
+        </ul>
+        <h3>Food Gallery:</h3>
+        <div class="food-gallery">
+            
+            <img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?w=400&h=300&fit=crop" alt="Stuffed pigeon - Traditional Egyptian stuffed dish">
+            
+            <img src="https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=400&h=300&fit=crop" alt="Grilled Chicken - Marinated and grilled">
+        </div>
+    </section>
+
+    <section id="japan" class="floor">
+        <h2>Floor 2: Japan</h2>
+        <p>Discover Japanese culinary art with sushi, ramen, and tempura. A floor reflecting precision and purity in Japanese culture.</p>
+        <h3>Menu:</h3>
+        <ul>
+            <li>Sushi - Fresh fish over rice</li>
+            <li>Ramen - Noodle soup</li>
+            <li>Tempura - Fried vegetables</li>
+            <li>Teriyaki Chicken - Grilled chicken with sauce</li>
+        </ul>
+        <h3>Food Gallery:</h3>
+        <div class="food-gallery">
+            <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=400&h=300&fit=crop" alt="Sushi - Fresh fish over rice">
+            <img src="https://images.unsplash.com/photo-1557872943-16a5ac26437e?w=400&h=300&fit=crop" alt="Ramen - Noodle soup">
+            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=400&h=300&fit=crop" alt="Tempura - Fried vegetables">
+            <img src="https://images.unsplash.com/photo-1562967914-608f82629710?w=400&h=300&fit=crop" alt="Teriyaki Chicken - Grilled with sauce">
+        </div>
+    </section>
+
+    <section id="india" class="floor">
+        <h2>Floor 3: India</h2>
+        <p>Savor rich spices in curry, biryani, and naan. This floor offers a spicy and diverse Indian cuisine experience.</p>
+        <h3>Menu:</h3>
+        <ul>
+            <li>Chicken Curry - Chicken with spices</li>
+            <li>Biryani - Rice with meat and spices</li>
+            <li>Naan - Indian bread</li>
+            <li>Samosa - Stuffed pastries</li>
+        </ul>
+        <h3>Food Gallery:</h3>
+        <div class="food-gallery">
+            <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400&h=300&fit=crop" alt="Chicken Curry - Chicken with spices">
+            <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400&h=300&fit=crop" alt="Biryani - Rice with meat and spices">
+            <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=400&h=300&fit=crop" alt="Naan - Indian bread">
+            <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=400&h=300&fit=crop" alt="Samosa - Stuffed pastries">
+        </div>
+    </section>
+
+    <section id="mexico" class="floor">
+        <h2>Floor 4: Mexico</h2>
+        <p>Enjoy tacos, enchiladas, and guacamole. A floor full of colors and spicy flavors from Mexican cuisine.</p>
+        <h3>Menu:</h3>
+        <ul>
+            <li>Tacos - Tortillas with meat</li>
+            <li>Enchiladas - Stuffed rolls</li>
+            <li>Guacamole - Avocado dip</li>
+            <li>Chili con Carne - Meat with beans</li>
+        </ul>
+        <h3>Food Gallery:</h3>
+        <div class="food-gallery">
+            <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=400&h=300&fit=crop" alt="Tacos - Tortillas with meat">
+            <img src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=400&h=300&fit=crop" alt="Enchiladas - Stuffed rolls">
+            <img src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d?w=400&h=300&fit=crop" alt="Guacamole - Avocado dip">
+
+        </div>
+    </section>
+
+    <section id="booking" class="floor">
+        <h2>How to Book</h2>
+        <p>Reserve your table at Global Floors Restaurant in Zamalek. Fill out the form below, and we'll confirm your reservation via email or phone.</p>
+        <form action="#" method="post">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone" required>
+            
+            <label for="date">Date:</label>
+            <input type="date" id="date" name="date" required>
+            
+            <label for="time">Time:</label>
+            <input type="time" id="time" name="time" required>
+            
+            <label for="guests">Number of Guests:</label>
+            <select id="guests" name="guests" required>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5+">5+</option>
+            </select>
+            
+            <button type="submit">Submit Reservation</button>
+        </form>
+        <p>For direct inquiries, call us at +20 123 456 7890 or email reservations@globalfloors.com.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Global Floors Restaurant. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function showFloor(floorId) {
+            // Hide all sections
+            const floors = document.querySelectorAll('.floor');
+            floors.forEach(floor => floor.classList.remove('active'));
+            
+            // Show the selected floor
+            document.getElementById(floorId).classList.add('active');
+        }
+    </script>
+
+</body>
+</html>
